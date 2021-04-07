@@ -1,9 +1,14 @@
-[addCard](#addCard)
-[deleteCard](#deleteCard)
-[editCard](#editCard)
-[moveCard](#moveCard)
-[toggleMenu](#toggleMenu)
-[updateLog](#updateLog)
+- 1. [addCard](#addCard)
+
+- 2. [deleteCard](#deleteCard)
+
+- 3. [editCard](#editCard)
+
+- 4. [moveCard](#moveCard)
+
+- 5. [toggleMenu](#toggleMenu)
+
+- 6. [updateLog](#updateLog)
 
 ## **addCard**
 

@@ -1,14 +1,28 @@
-- 1. [addCard](#addCard)
+# 유스케이스
 
-- 2. [deleteCard](#deleteCard)
+아델라가 해줄 것 
 
-- 3. [editCard](#editCard)
+<br/>
+<hr/>
+<br/>
 
-- 4. [moveCard](#moveCard)
+## 목차
 
-- 5. [toggleMenu](#toggleMenu)
+1. [addCard](#addCard)
 
-- 6. [updateLog](#updateLog)
+2. [deleteCard](#deleteCard)
+
+3. [editCard](#editCard)
+
+4. [moveCard](#moveCard)
+
+5. [toggleMenu](#toggleMenu)
+
+6. [updateLog](#updateLog)
+
+<br/>
+<hr/>
+<br/>
 
 ## **addCard**
 

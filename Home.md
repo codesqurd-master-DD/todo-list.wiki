@@ -1,1 +1,1 @@
-Welcome to the todo-list wiki!
+더 나은 협업을 위해 여러가지 고민한 내용들입니다. 
